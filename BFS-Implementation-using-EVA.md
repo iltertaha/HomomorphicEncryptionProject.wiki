@@ -16,7 +16,7 @@ Algorithm's steps can be seen from the list below:
 In this task, we have two sides: client and server. Client is a **trusted entity**. It can encrypt and decrypt data with **it's key.**. 
 On the other hand, server is **unable to decrypt data since it doesn't have key.** 
 
-Adjacency matrix has been used. During iterations, to decide which nodes are reachable from the current node is retrieved from the trusted entity.  Data that contains unvisited nodes which are not in the queue. Client takes this list and masks to decide which nodes are actually reachable.  
+Adjacency matrix has been used. During iterations, in order to decide which nodes are reachable from the current node, the actual reachable nodes list is kept in the trusted entity.  Data that contains unvisited nodes which are not in the queue are sent to the client at each pass. Then client takes this list and masks to decide which nodes are actually reachable. During next iteration, encryption algorithm uses this to iterate on the queue with new elements. 
   
 
 
